@@ -1,0 +1,32 @@
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  min-height: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #040711;
+  background-image: radial-gradient(circle at 15% 20%, rgba(34, 211, 238, 0.18), transparent 35%),
+    radial-gradient(circle at 85% 10%, rgba(239, 68, 68, 0.16), transparent 35%),
+    radial-gradient(circle at 50% 100%, rgba(16, 185, 129, 0.12), transparent 45%);
+}
+
+::selection {
+  background: rgba(34, 211, 238, 0.4);
+  color: #ffffff;
+}
+
+.glass-grid {
+  background-image: linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(circle at center, black 40%, transparent 95%);
+}
